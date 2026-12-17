@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <title>MusicalySonic</title>
+  <circle cx="24" cy="24" r="23.5" fill="#ff3e4c"/>
+  <path d="M6 24h6l4.5-11 6 22L29 10l5 19 3-7h5" fill="none" stroke="#130b0c" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" font-family="Arial,Helvetica,sans-serif">
+<title>A Night at the Opera • MusicalySonic</title>
+<defs>
+<radialGradient id="fade" cx=".28" cy=".16" r=".93"><stop stop-color="#fff"/><stop offset=".23" stop-color="#fa8d84"/><stop offset=".64" stop-color="#fff0c9"/><stop offset="1" stop-color="#273443"/></radialGradient>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#fff0c9" stop-opacity=".15"/><stop offset=".7" stop-color="#273443" stop-opacity="0"/><stop offset="1" stop-color="#fa8d84" stop-opacity=".16"/></linearGradient>
+<clipPath id="c"><path d="M0 51h400v230H0z"/></clipPath></defs>
+<rect width="400" height="400" fill="#273443"/><rect width="400" height="400" fill="url(#bg)"/>
+<g fill="#fff" font-size="14" letter-spacing="1.9" font-weight="700"><text x="22" y="33">QUEEN</text><text x="378" y="33" text-anchor="end" fill="#fff0c9">MS / 14</text></g>
+<g clip-path="url(#c)"><circle cx="199" cy="164" r="80" fill="url(#fade)"/><g fill="none" stroke="#fff0c9" stroke-width="2"><rect x="98" y="63" width="204" height="204" transform="rotate(0 200 165)" stroke="#fa8d84"/><rect x="98" y="63" width="204" height="204" transform="rotate(7.800000000000001 200 165)" stroke="#fff0c9"/><rect x="98" y="63" width="204" height="204" transform="rotate(15.600000000000001 200 165)" stroke="#fff0c9"/><rect x="98" y="63" width="204" height="204" transform="rotate(23.400000000000002 200 165)" stroke="#fa8d84"/><rect x="98" y="63" width="204" height="204" transform="rotate(31.200000000000003 200 165)" stroke="#fff0c9"/><rect x="98" y="63" width="204" height="204" transform="rotate(39 200 165)" stroke="#fff0c9"/><rect x="98" y="63" width="204" height="204" transform="rotate(46.800000000000004 200 165)" stroke="#fa8d84"/><rect x="98" y="63" width="204" height="204" transform="rotate(54.6 200 165)" stroke="#fff0c9"/><rect x="98" y="63" width="204" height="204" transform="rotate(62.400000000000006 200 165)" stroke="#fff0c9"/><rect x="98" y="63" width="204" height="204" transform="rotate(70.2 200 165)" stroke="#fa8d84"/></g></g>
+<path d="M22 294H378" stroke="#fff0c9" opacity=".7"/>
+<text x="20" y="336" font-size="36" fill="white" letter-spacing="-1.6" font-weight="900">A NIGHT AT</text>
+<text x="20" y="375" font-size="36" fill="white" letter-spacing="-1.6" font-weight="900">THE OPERA</text>
+</svg>

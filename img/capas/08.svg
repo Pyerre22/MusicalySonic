@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" font-family="Arial,Helvetica,sans-serif">
+<title>? • MusicalySonic</title>
+<defs>
+<radialGradient id="fade" cx=".28" cy=".16" r=".93"><stop stop-color="#fff"/><stop offset=".23" stop-color="#a1adbb"/><stop offset=".64" stop-color="#f5f4e4"/><stop offset="1" stop-color="#282932"/></radialGradient>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f5f4e4" stop-opacity=".15"/><stop offset=".7" stop-color="#282932" stop-opacity="0"/><stop offset="1" stop-color="#a1adbb" stop-opacity=".16"/></linearGradient>
+<clipPath id="c"><path d="M0 51h400v230H0z"/></clipPath></defs>
+<rect width="400" height="400" fill="#282932"/><rect width="400" height="400" fill="url(#bg)"/>
+<g fill="#fff" font-size="14" letter-spacing="1.9" font-weight="700"><text x="22" y="33">XXXTENTACION</text><text x="378" y="33" text-anchor="end" fill="#f5f4e4">MS / 08</text></g>
+<g clip-path="url(#c)"><text x="185" y="267" fill="#f5f4e4" font-size="282" font-weight="900" transform="rotate(-12 185 165)" text-anchor="middle">?</text><g fill="none" stroke="#f5f4e4" stroke-width="2"><path d="M30 210 350 110 M90 65 300 279"/></g></g>
+<path d="M22 294H378" stroke="#f5f4e4" opacity=".7"/>
+<text x="20" y="364" font-size="55" fill="white" letter-spacing="-1.6" font-weight="900">?</text>
+</svg>

@@ -1,0 +1,767 @@
+/* MUSICALYSONIC — página individual do álbum */
+
+.pagina-album {
+    --album-borda: rgba(255, 255, 255, 0.11);
+    --album-texto: #f5f5f7;
+    --album-suave: #b1a7aa;
+    --album-vermelho: var(--acao);
+    --album-vermelho-claro: #ff6374;
+    width: min(1180px, 92%);
+    margin: 0 auto;
+    padding: 30px 0 55px;
+    color: var(--album-texto);
+}
+
+.cabecalho-album {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 26px;
+}
+.voltar-albuns {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--album-suave);
+    font-size: 0.9rem;
+    transition:
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+.voltar-albuns,
+.marca-album {
+    padding-block: 8px;
+}
+.voltar-albuns span {
+    font-size: 1.35rem;
+}
+.voltar-albuns:hover {
+    color: #fff;
+    transform: translateX(-3px);
+}
+.marca-album {
+    color: #fff;
+    font-size: 0.82rem;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+.marca-album span {
+    color: var(--album-vermelho-claro);
+}
+
+.detalhes-album {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    grid-template-columns: minmax(0, min(33vw, 350px)) minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(30px, 5vw, 66px);
+    min-height: 440px;
+    padding: clamp(28px, 5vw, 58px);
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 78% 35%, rgba(237, 27, 53, 0.16), transparent 48%),
+        linear-gradient(135deg, #1a1519, #0b0b0e 78%);
+    border: 1px solid var(--album-borda);
+    border-radius: 22px;
+    box-shadow: 0 28px 80px rgba(0, 0, 0, 0.28);
+}
+.detalhes-album::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background:
+        linear-gradient(90deg, rgba(10, 10, 12, 0.12), rgba(10, 10, 12, 0.42) 42%, rgba(10, 10, 12, 0.94)),
+        linear-gradient(0deg, rgba(10, 10, 12, 0.65), transparent 35%, rgba(10, 10, 12, 0.18));
+}
+.detalhes-album .capa-detalhes,
+.detalhes-album .info-detalhes {
+    position: relative;
+    z-index: 2;
+}
+.capa-detalhes {
+    width: 100%;
+    max-width: 350px;
+    aspect-ratio: 1;
+    border-radius: 13px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 24px 65px rgba(0, 0, 0, 0.62);
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+.capa-detalhes:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 30px 75px rgba(0, 0, 0, 0.72);
+}
+.info-detalhes {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    max-width: 660px;
+}
+.etiqueta-detalhes {
+    margin: 0 0 12px;
+    color: var(--album-vermelho-claro);
+    font-size: 0.75rem;
+    font-weight: 850;
+    letter-spacing: 2px;
+}
+.info-detalhes h1 {
+    margin: 0 0 14px;
+    color: #fff;
+    font-size: clamp(2.5rem, 5.7vw, 5rem);
+    font-weight: 900;
+    line-height: 1.02;
+    letter-spacing: -0.055em;
+    overflow-wrap: anywhere;
+    text-wrap: balance;
+    text-shadow: 0 4px 25px rgba(0, 0, 0, 0.28);
+}
+.artista-detalhes {
+    margin: 0 0 18px;
+    color: #e0dce0;
+    font-size: clamp(1.1rem, 2vw, 1.4rem);
+    font-weight: 500;
+    overflow-wrap: anywhere;
+}
+.genero-detalhes {
+    display: inline-flex;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    padding: 8px 13px;
+    color: #e5e5eb;
+    background: rgba(12, 12, 15, 0.48);
+    border: 1px solid rgba(255, 255, 255, 0.17);
+    border-radius: 999px;
+    font-size: 0.78rem;
+    backdrop-filter: blur(8px);
+}
+.nota-detalhes {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    margin-top: 25px;
+    padding-top: 17px;
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+}
+.nota-detalhes p {
+    margin: 0;
+    color: var(--album-suave);
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+    text-transform: uppercase;
+}
+.nota-detalhes strong {
+    color: #fff;
+    font-size: 2.15rem;
+    font-weight: 900;
+    letter-spacing: -1px;
+}
+.nota-detalhes strong .escala {
+    color: var(--album-suave);
+    font-size: 1.25rem;
+}
+.nota-detalhes small {
+    color: var(--album-suave);
+    font-size: 0.78rem;
+}
+.nota-detalhes .estrelas-avaliacao {
+    margin: 0;
+    width: min(100%, 242px);
+}
+.nota-remover {
+    text-decoration: underline;
+    padding: 5px 0;
+}
+.acoes-album {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 17px;
+}
+.acoes-album button {
+    width: auto;
+    margin: 0;
+    padding: 10px 15px;
+    min-height: 44px;
+    font-size: 0.85rem;
+}
+.nav-albuns {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: 27px;
+    padding-top: 16px;
+    border-top: 1px solid var(--album-borda);
+}
+.nav-albuns a {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    min-height: 44px;
+    min-width: 0;
+    color: var(--album-suave);
+    font-size: 0.8rem;
+    overflow-wrap: anywhere;
+}
+.nav-albuns a:last-child {
+    text-align: right;
+    justify-content: flex-end;
+}
+.nav-albuns a:hover {
+    color: var(--album-vermelho-claro);
+}
+.album-nao-encontrado {
+    grid-template-columns: 1fr;
+    min-height: 300px;
+}
+.album-nao-encontrado .botao-principal {
+    display: inline-flex;
+    margin-top: 10px;
+}
+
+.area-resenhas {
+    margin-top: 66px;
+}
+.titulo-secao-resenhas {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+.titulo-secao-resenhas h2 {
+    margin: 0 0 8px;
+    color: #fff;
+    font-size: clamp(1.8rem, 3.5vw, 2.65rem);
+    font-weight: 900;
+    letter-spacing: -0.045em;
+}
+.titulo-secao-resenhas p {
+    color: var(--album-suave);
+    font-size: 0.94rem;
+    line-height: 1.65;
+}
+.icone-resenha {
+    display: grid;
+    width: 54px;
+    height: 54px;
+    flex-shrink: 0;
+    place-items: center;
+    color: var(--album-vermelho-claro);
+    background: rgba(237, 27, 53, 0.09);
+    border: 1px solid rgba(237, 27, 53, 0.25);
+    border-radius: 16px;
+    font-size: 1.55rem;
+}
+
+.grade-resenhas {
+    display: grid;
+    grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+    align-items: stretch;
+    gap: 20px;
+}
+.cartao-escrever-resenha,
+.resenha-salva {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    padding: clamp(22px, 3vw, 32px);
+    background: linear-gradient(145deg, rgba(25, 22, 25, 0.96), rgba(14, 12, 16, 0.98));
+    border: 1px solid var(--album-borda);
+    border-radius: 17px;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.16);
+}
+.cartao-escrever-resenha {
+    border-top: 2px solid var(--album-vermelho);
+}
+.resenha-salva {
+    border-top: 2px solid rgba(237, 27, 53, 0.55);
+}
+.cabecalho-cartao {
+    margin: 0 0 18px;
+    color: #ededf1;
+    font-size: 0.95rem;
+    font-weight: 800;
+}
+#texto-resenha {
+    display: block;
+    width: 100%;
+    min-height: 190px;
+    max-height: 70vh;
+    flex: 1;
+    padding: 17px;
+    color: var(--album-texto);
+    background: #0a090c;
+    border: 1px solid #816f78;
+    border-radius: 11px;
+    font-family: inherit;
+    font-size: 1rem;
+    line-height: 1.8;
+    resize: vertical;
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+#texto-resenha::placeholder {
+    color: #8d8288;
+}
+#texto-resenha:focus {
+    outline: 2px solid var(--album-vermelho-claro);
+    outline-offset: 3px;
+    border-color: var(--album-vermelho);
+    box-shadow: 0 0 0 3px rgba(237, 27, 53, 0.13);
+}
+.rodape-resenha {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    margin-top: 18px;
+}
+#contador-resenha {
+    color: var(--album-suave);
+    font-size: 0.8rem;
+}
+#form-resenha .botao-principal {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 13px 19px;
+    color: #fff;
+    background: var(--album-vermelho);
+    border: 1px solid var(--album-vermelho);
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 0.82rem;
+    font-weight: 800;
+    cursor: pointer;
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+#form-resenha .botao-principal:hover {
+    background: #c9162d;
+    box-shadow: 0 8px 24px rgba(237, 27, 53, 0.24);
+    transform: translateY(-2px);
+}
+#form-resenha .botao-principal:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 4px;
+}
+#mensagem-resenha {
+    min-height: 1.4em;
+    margin: 13px 0 0;
+    color: var(--album-vermelho-claro);
+    font-size: 0.85rem;
+    line-height: 1.5;
+}
+.conteudo-resenha {
+    flex: 1;
+    padding: 4px 0 24px;
+}
+.aspas-resenha {
+    display: block;
+    height: 44px;
+    color: var(--album-vermelho);
+    font-family: Georgia, serif;
+    font-size: 4rem;
+    line-height: 1;
+}
+#resenha-exibida {
+    max-height: 45vh;
+    overflow: auto;
+    padding-right: 6px;
+    margin: 10px 0 0;
+    color: #d4cdd1;
+    font-size: 0.96rem;
+    line-height: 1.85;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+.rodape-publicacao {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: auto;
+    padding-top: 17px;
+    color: var(--album-suave);
+    border-top: 1px solid var(--album-borda);
+    font-size: 0.78rem;
+}
+.rodape-publicacao .botao-limpar {
+    text-decoration: underline;
+    padding: 4px 0;
+}
+.rodape-pagina-album {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 60px;
+    padding-top: 22px;
+    color: var(--album-suave);
+    border-top: 1px solid var(--album-borda);
+    font-size: 0.75rem;
+}
+.rodape-pagina-album span:first-child {
+    font-weight: 850;
+    letter-spacing: 1.5px;
+}
+
+@media (max-width: 800px) {
+    .detalhes-album {
+        grid-template-columns: minmax(0, 260px) minmax(0, 1fr);
+        gap: 28px;
+        min-height: 360px;
+        padding: 28px;
+    }
+    .detalhes-album.album-nao-encontrado {
+        grid-template-columns: 1fr;
+    }
+    .grade-resenhas {
+        grid-template-columns: 1fr;
+    }
+    .resenha-salva {
+        min-height: 220px;
+    }
+    .area-resenhas {
+        margin-top: 52px;
+    }
+}
+@media (max-width: 680px) {
+    .pagina-album {
+        width: 92%;
+        padding-top: 20px;
+    }
+    .cabecalho-album {
+        margin-bottom: 20px;
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+    .marca-album {
+        font-size: 0.7rem;
+        letter-spacing: 1px;
+    }
+    .voltar-albuns {
+        font-size: 0.8rem;
+    }
+    .detalhes-album {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px;
+        min-height: auto;
+        padding: 22px 18px 28px;
+        border-radius: 17px;
+    }
+    .detalhes-album::before {
+        background: linear-gradient(
+            0deg,
+            rgba(10, 10, 12, 0.95),
+            rgba(10, 10, 12, 0.58) 65%,
+            rgba(10, 10, 12, 0.25)
+        );
+    }
+    .capa-detalhes {
+        width: min(100%, 260px);
+        margin: 0 auto;
+    }
+    .info-detalhes h1 {
+        font-size: clamp(2.35rem, 10vw, 3.6rem);
+    }
+    .nota-detalhes {
+        margin-top: 22px;
+    }
+    .acoes-album button {
+        flex: 1 1 148px;
+    }
+    .area-resenhas {
+        margin-top: 44px;
+    }
+    .titulo-secao-resenhas {
+        align-items: flex-start;
+    }
+    .icone-resenha {
+        width: 44px;
+        height: 44px;
+    }
+    .cartao-escrever-resenha,
+    .resenha-salva {
+        padding: 20px;
+    }
+    .rodape-resenha {
+        align-items: stretch;
+    }
+    #contador-resenha,
+    #form-resenha .botao-principal {
+        width: 100%;
+    }
+    .rodape-pagina-album {
+        flex-direction: column;
+        gap: 9px;
+    }
+}
+
+#resenha-exibida:focus-visible {
+    outline: 2px solid var(--album-vermelho-claro);
+    outline-offset: 3px;
+}
+#texto-resenha[aria-invalid="true"] {
+    border-color: var(--album-vermelho-claro);
+}
+@media (max-width: 420px) {
+    .cabecalho-album {
+        gap: 2px 12px;
+    }
+    .info-detalhes h1 {
+        font-size: clamp(2rem, 9.6vw, 2.6rem);
+    }
+    .icone-resenha {
+        display: none;
+    }
+    .nav-albuns {
+        flex-direction: column;
+        gap: 6px;
+    }
+    .acoes-album button {
+        flex-basis: 100%;
+    }
+    .rodape-pagina-album {
+        margin-top: 34px;
+    }
+}
+
+/* A foto permanece atrás do álbum e da área de resenhas durante a rolagem. */
+.fundo-artista {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    overflow: hidden;
+    pointer-events: none;
+    background: #0a090c;
+}
+.foto-artista {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 36%;
+    opacity: 0;
+    transition: opacity 250ms ease-out;
+}
+.fundo-artista.retrato .foto-artista {
+    object-position: 50% 34%;
+}
+/* Suaviza as laterais em telas largas sem ampliar demais uma foto vertical. */
+@media (min-width: 681px) and (min-aspect-ratio: 6/5) {
+    .fundo-artista.retrato {
+        background: radial-gradient(ellipse at 50% 25%, #4b1a26, #100b10 72%);
+    }
+    .fundo-artista.retrato .foto-artista {
+        width: min(100%, 118vh);
+        margin-inline: auto;
+        -webkit-mask-image: linear-gradient(90deg, transparent, #000 21%, #000 79%, transparent);
+        mask-image: linear-gradient(90deg, transparent, #000 21%, #000 79%, transparent);
+    }
+}
+.fundo-artista.pronto .foto-artista {
+    opacity: 1;
+}
+.fundo-artista::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(180deg, #09090bd9, #09090b24 17%, #09090b0a 30%, #09090b70 60%, #09090bb3),
+        linear-gradient(90deg, #09090b61, transparent 42%, transparent 64%, #09090b4d);
+}
+.pagina-album.com-foto {
+    position: relative;
+    z-index: 1;
+    --album-suave: #d7ced2;
+    --album-borda: rgba(255, 255, 255, .16);
+    --album-vermelho-claro: #ff8692;
+}
+.com-foto .cabecalho-album {
+    margin-bottom: clamp(190px, 41vh, 480px);
+    margin-bottom: clamp(190px, 41svh, 480px);
+    text-shadow: 0 1px 5px #000;
+}
+.com-foto .voltar-albuns,
+.com-foto .marca-album {
+    color: #fff;
+    border: 1px solid #ffffff30;
+    border-radius: 999px;
+    background: #09090bb8;
+    padding: 10px 16px;
+    line-height: 1.2;
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+}
+.com-foto .voltar-albuns:hover,
+.com-foto .marca-album:hover {
+    background: #1b1115;
+    border-color: var(--album-vermelho-claro);
+}
+.com-foto .detalhes-album {
+    min-height: 0;
+    grid-template-columns: minmax(0, clamp(210px, 21vw, 280px)) minmax(0, 1fr);
+    gap: clamp(22px, 3vw, 42px);
+    padding: clamp(24px, 2.8vw, 40px);
+    background: linear-gradient(115deg, rgba(18, 14, 18, .80), rgba(12, 10, 14, .87));
+    box-shadow: 0 14px 55px #0004;
+}
+.com-foto .detalhes-album::before {
+    background: radial-gradient(ellipse at 30% 110%, #ae16251a, transparent 58%);
+}
+.com-foto .info-detalhes {
+    max-width: none;
+}
+.com-foto .info-detalhes h1 {
+    font-size: clamp(2.3rem, 4.2vw, 4.15rem);
+    text-wrap: balance;
+}
+.com-foto .identidade-album,
+.com-foto .interacoes-album {
+    min-width: 0;
+}
+.com-foto .nota-detalhes {
+    margin-top: 16px;
+    padding-top: 12px;
+}
+.com-foto .nota-detalhes small {
+    font-size: .81rem;
+    line-height: 1.5;
+}
+.com-foto .acoes-album {
+    margin-top: 13px;
+}
+.com-foto .acoes-album button {
+    padding-inline: 12px;
+}
+.com-foto .nav-albuns {
+    margin-top: 21px;
+    padding-top: 12px;
+}
+.com-foto .nav-albuns a {
+    font-size: .89rem;
+}
+.com-foto .area-resenhas {
+    margin-top: clamp(26px, 4vw, 52px);
+}
+.com-foto .titulo-secao-resenhas {
+    padding: 18px clamp(18px, 2.7vw, 32px);
+    margin-bottom: 18px;
+    background: linear-gradient(110deg, #100e12de, #100e12bb);
+    border-radius: 16px;
+    border: 1px solid var(--album-borda);
+}
+.com-foto .cartao-escrever-resenha,
+.com-foto .resenha-salva {
+    background: linear-gradient(140deg, rgba(20, 17, 21, .84), rgba(13, 11, 15, .80));
+}
+.com-foto .rodape-pagina-album {
+    padding: 18px;
+    border-radius: 12px;
+    background: #0c0a0ecf;
+    color: #e6e0e3;
+}
+@media (min-width: 1024px) {
+    .com-foto .info-detalhes {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(295px, 41%);
+        align-items: center;
+        column-gap: clamp(22px, 2.7vw, 38px);
+    }
+    .com-foto .interacoes-album {
+        padding-left: clamp(18px, 2vw, 28px);
+        border-left: 1px solid var(--album-borda);
+    }
+    .com-foto .nota-detalhes {
+        border-top: none;
+        padding: 0;
+        margin: 0;
+    }
+    .com-foto .nav-albuns {
+        grid-column: 1 / -1;
+    }
+}
+@media (max-width: 1023px) {
+    .com-foto .detalhes-album {
+        align-items: start;
+        grid-template-columns: minmax(0, 32%) minmax(0, 1fr);
+    }
+    .com-foto .cabecalho-album {
+        margin-bottom: clamp(155px, 35svh, 370px);
+    }
+}
+@media (max-width: 680px) {
+    .fundo-artista .foto-artista {
+        height: 65vh;
+        height: clamp(365px, 65svh, 620px);
+        object-position: 50% 32%;
+        -webkit-mask-image: linear-gradient(#000 60%, transparent);
+        mask-image: linear-gradient(#000 60%, transparent);
+    }
+    .com-foto .cabecalho-album {
+        margin-bottom: clamp(150px, 30svh, 310px);
+        gap: 6px;
+    }
+    .com-foto .marca-album,
+    .com-foto .voltar-albuns {
+        padding: 8px 10px;
+        font-size: .75rem;
+    }
+    .com-foto .voltar-albuns {
+        gap: 5px;
+    }
+    .com-foto .detalhes-album {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 20px;
+        gap: 18px;
+    }
+    .com-foto .capa-detalhes {
+        width: min(56vw, 230px);
+        margin-inline: auto;
+    }
+    .com-foto .identidade-album {
+        text-align: center;
+    }
+    .com-foto .info-detalhes h1 {
+        font-size: clamp(1.9rem, 8.5vw, 2.8rem);
+        margin-bottom: 9px;
+    }
+    .com-foto .artista-detalhes {
+        margin-bottom: 10px;
+    }
+    .com-foto .titulo-secao-resenhas {
+        padding: 17px;
+    }
+    .com-foto .titulo-secao-resenhas h2 {
+        font-size: 1.65rem;
+    }
+}
+@media (max-width: 365px) {
+    .com-foto .marca-album { font-size: .66rem; letter-spacing: 0; }
+    .com-foto .voltar-albuns { font-size: .71rem; }
+}
+@media (max-height: 500px) and (orientation: landscape) {
+    .com-foto .cabecalho-album { margin-bottom: 25vh; }
+}
+@media (prefers-reduced-transparency: reduce), (forced-colors: active) {
+    .com-foto .detalhes-album,
+    .com-foto .titulo-secao-resenhas,
+    .com-foto .cartao-escrever-resenha,
+    .com-foto .resenha-salva {
+        background: #110f13;
+    }
+}

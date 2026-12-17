@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090909">
+    <meta name="description" content="Descubra álbuns, conheça artistas e construa sua própria história musical no MusicalySonic.">
+    <title>MusicalySonic — Sua história musical</title>
+    <link rel="icon" href="img/ms.svg" type="image/svg+xml">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="albuns.js" defer></script>
+    <script src="app.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo</a>
+    <p class="feedback-global" id="feedback-global" role="status" aria-live="polite" aria-atomic="true"></p>
+    <noscript><p class="aviso-site">Ative o JavaScript para explorar o catálogo e salvar sua biblioteca.</p></noscript>
+
+    <aside class="sidebar">
+        <a href="#inicio" class="logo" aria-label="MusicalySonic, início">
+            <img src="img/ms.svg" alt="" width="43" height="43" class="logo-simbolo">
+            <span class="logo-nome">musicaly<span>sonic</span></span>
+        </a>
+
+        <div class="sidebar-identidade">
+            <span aria-hidden="true" class="identidade-ponto"></span>
+            SEU ARQUIVO MUSICAL
+        </div>
+
+        <nav class="menu" aria-label="Navegação principal">
+            <p class="menu-titulo">DESCOBRIR</p>
+
+            <a href="#inicio" class="menu-link ativo" aria-current="location">
+                <span class="menu-icone" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m3 10 9-7 9 7v11h-7v-7h-4v7H3z"/></svg></span> Início
+            </a>
+            <a href="#explorar" class="menu-link">
+                <span class="menu-icone" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg></span> Explorar
+            </a>
+            <a href="#avaliacoes" class="menu-link">
+                <span class="menu-icone" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m12 2 3 6.5 7 .9-5 5 .9 7L12 18l-6 3.4 1-7-5-5 7-.9z"/></svg></span> Avaliações
+            </a>
+
+            <p class="menu-titulo biblioteca-titulo">MINHA MÚSICA</p>
+
+            <a href="#favoritos" class="menu-link">
+                <span class="menu-icone" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 21 3.5 12.4C-2.1 4.4 7.5 0 12 6.7 16.5 0 26.1 4.4 20.5 12.4Z"/></svg></span> Favoritos
+            </a>
+            <a href="#colecao" class="menu-link">
+                <span class="menu-icone" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 4v16M9 4v16M14 5l6 14"/></svg></span> Coleção
+            </a>
+        </nav>
+
+        <div class="sidebar-manifesto">
+            <img src="img/ms.svg" alt="" class="manifesto-logo">
+            <p class="manifesto-titulo">Música é memória.</p>
+            <p class="manifesto-texto">
+                Sua biblioteca é armazenada neste navegador.
+            </p>
+        </div>
+
+        <footer class="sidebar-footer">
+            <span>INDEPENDENTE POR NATUREZA.</span>
+            <p>MusicalySonic © 2026</p>
+        </footer>
+    </aside>
+
+    <main class="conteudo" id="inicio" tabindex="-1">
+
+        <header class="topbar" id="conteudo-principal" tabindex="-1">
+            <div class="caminho">
+                <span>MS</span>
+                <span aria-hidden="true" class="caminho-separador">/</span>
+                <span id="secao-atual">INÍCIO</span>
+            </div>
+
+            <form class="busca" id="form-busca" role="search">
+                <span class="busca-icone" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg></span>
+                <input type="search" id="campo-busca" placeholder="Álbum, artista ou gênero"
+                    aria-label="Buscar álbuns, artistas ou gêneros" aria-controls="grade-albuns" aria-keyshortcuts="Control+k Meta+k" autocomplete="off">
+                <button type="submit" class="busca-botao" aria-label="Ver resultados da busca" title="Buscar">→</button>
+            </form>
+        </header>
+
+        <section class="abertura">
+            <div class="abertura-conteudo">
+                <p class="sobretitulo">
+                    <span class="linha-vermelha"></span>
+                    UM UNIVERSO ALÉM DO PLAY
+                </p>
+
+                <h1>
+                    Sua próxima<br>
+                    obsessão tem<br>
+                    <span>uma trilha sonora.</span>
+                </h1>
+
+                <p class="abertura-descricao">
+                    Descubra álbuns, registre suas impressões e construa
+                    uma coleção que tenha a sua cara.
+                </p>
+
+                <div class="abertura-acoes">
+                    <a href="#explorar" class="botao-principal">
+                        Descobrir álbuns <span aria-hidden="true">→</span>
+                    </a>
+                    <a href="#colecao" class="botao-secundario">
+                        Minha biblioteca <span aria-hidden="true">→</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="abertura-arte" aria-hidden="true">
+                <div class="arte-grade"></div>
+
+                <div class="arte-circulo arte-circulo-externo"></div>
+                <div class="arte-circulo arte-circulo-meio"></div>
+
+                <div class="arte-disco">
+                    <div class="arte-disco-ranhuras"></div>
+                    <div class="arte-selo">
+                        <img src="img/ms.svg" alt="">
+                    </div>
+                </div>
+
+                <div class="arte-linha"></div>
+
+                <div class="arte-legenda">
+                    <span class="arte-legenda-ponto"></span>
+                    SOUND / IDENTITY
+                </div>
+
+            </div>
+
+            <div class="abertura-rodape" aria-hidden="true">
+                <span>ESCUTE COM ATENÇÃO.</span>
+                <span>LEVE A MÚSICA COM VOCÊ. ↓</span>
+            </div>
+        </section>
+
+        <section class="manifesto">
+
+            <div class="manifesto-conteudo">
+                <h2>
+                    Não é só sobre<br>
+                    <span>ouvir.</span> É sobre sentir.
+                </h2>
+                <p>
+                    Cada álbum conta uma história. Aqui, você escolhe
+                    quais merecem ficar na sua.
+                </p>
+            </div>
+            <div class="manifesto-assinatura">
+                <img src="img/ms.svg" alt="">
+                <span>FEITO PARA<br>QUEM VIVE MÚSICA.</span>
+            </div>
+        </section>
+
+        <section class="album-semana" id="album-semana" aria-labelledby="semana-nome" hidden>
+            <a id="semana-link-capa" class="album-semana-capa" href="#explorar"></a>
+            <div class="album-semana-info">
+                <p class="album-semana-etiqueta"><span class="status-ponto"></span> DESTAQUE DA SEMANA</p>
+                <h2 id="semana-nome">Álbum da semana</h2>
+                <p id="semana-artista"></p>
+                <p id="semana-genero"></p>
+                <div class="album-semana-acoes">
+                    <a id="semana-link" href="#explorar" class="botao-principal">Abrir álbum <span aria-hidden="true">→</span></a>
+                    <button type="button" id="semana-colecao" data-acao="colecao" class="botao-semana" aria-pressed="false">+ Adicionar à coleção</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="secao" id="explorar" tabindex="-1" aria-labelledby="titulo-explorar">
+            <div class="secao-cabecalho">
+                <div>
+                    <h2 id="titulo-explorar">Entre os discos.</h2>
+                    <p class="secao-descricao">
+                        Filtre por gênero ou ordene os álbuns pela nota.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="controles-albuns">
+                <div class="controles-legenda">
+                    <span class="status-ponto"></span>
+                    <span id="total-albuns" role="status" aria-atomic="true">Catálogo de álbuns</span>
+                </div>
+
+                <div class="filtros-albuns">
+                <div class="ordenacao">
+                    <label for="filtrar-genero">GÊNERO</label>
+                    <select id="filtrar-genero">
+                        <option value="">Todos</option>
+                    </select>
+                </div>
+                <div class="ordenacao">
+                    <label for="ordenar-albuns">ORDENAR</label>
+                    <select id="ordenar-albuns">
+                        <option value="padrao">Ordem padrão</option>
+                        <option value="maior-nota">Maior nota</option>
+                        <option value="menor-nota">Menor nota</option>
+                        <option value="nome">Nome (A–Z)</option>
+                        <option value="artista">Artista (A–Z)</option>
+                    </select>
+                </div>
+                <button type="button" id="limpar-filtros" class="botao-limpar" hidden>Limpar filtros</button>
+                </div>
+            </div>
+
+            <p class="ajuda-estrelas" id="ajuda-estrelas">Toque nas estrelas ou use as setas para avaliar de 0,5 a 5. Enter confirma a nota exibida.</p>
+            <div class="grade-albuns" id="grade-albuns">
+                <!-- Os álbuns são carregados pelo script.js. -->
+            </div>
+
+        </section>
+
+        <section class="secao secao-pessoal" id="avaliacoes" tabindex="-1" aria-labelledby="titulo-avaliacoes">
+            <div class="secao-cabecalho">
+                <div>
+                    <h2 id="titulo-avaliacoes">O que ficou.</h2>
+                    <p class="secao-descricao">
+                        Suas notas, suas impressões, sua maneira de ouvir.
+                    </p>
+                </div>
+            </div>
+
+            <div class="painel-introducao">
+                <span class="painel-simbolo" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m12 2 3 6.5 7 .9-5 5 .9 7L12 18l-6 3.4 1-7-5-5 7-.9z"/></svg></span>
+                <p>
+                    Suas notas e resenhas ficam salvas neste navegador. Abra um álbum para escrever ou editar uma resenha.
+                </p>
+            </div>
+
+            <div class="grade-albuns" id="grade-avaliacoes"></div>
+        </section>
+
+        <section class="secao secao-pessoal" id="favoritos" tabindex="-1" aria-labelledby="titulo-favoritos">
+            <div class="secao-cabecalho">
+                <div>
+                    <h2 id="titulo-favoritos">Em repetição.</h2>
+                    <p class="secao-descricao">
+                        Aqueles discos para os quais você sempre volta.
+                    </p>
+                </div>
+            </div>
+
+            <div class="painel-introducao">
+                <span class="painel-simbolo" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 21 3.5 12.4C-2.1 4.4 7.5 0 12 6.7 16.5 0 26.1 4.4 20.5 12.4Z"/></svg></span>
+                <p>
+                    Marque seus álbuns favoritos e monte sua própria seleção.
+                </p>
+            </div>
+
+            <div class="grade-albuns" id="grade-favoritos"></div>
+        </section>
+
+        <section class="secao secao-pessoal" id="colecao" tabindex="-1" aria-labelledby="titulo-colecao">
+            <div class="secao-cabecalho">
+                <div>
+                    <h2 id="titulo-colecao">Seu repertório.</h2>
+                    <p class="secao-descricao">
+                        Uma coleção que cresce junto com você.
+                    </p>
+                </div>
+            </div>
+
+            <div class="painel-introducao">
+                <span class="painel-simbolo" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 4v16M9 4v16M14 5l6 14"/></svg></span>
+                <p>
+                    Adicione álbuns à sua coleção para manter seus discos
+                    reunidos em um só lugar.
+                </p>
+            </div>
+
+            <div class="grade-albuns" id="grade-colecao"></div>
+        </section>
+
+        <footer class="rodape">
+            <div class="rodape-marca">
+                <img src="img/ms.svg" alt="" class="logo-rodape">
+                <div>
+                    <p class="rodape-nome">MUSICALYSONIC</p>
+                    <p class="rodape-slogan">MÚSICA É MEMÓRIA.</p>
+                </div>
+            </div>
+
+            <p class="rodape-frase">
+                Sua biblioteca fica salva neste navegador.
+            </p>
+
+            <a href="#inicio" class="voltar-topo">
+                VOLTAR AO TOPO ↑
+            </a>
+        </footer>
+
+    </main>
+
+</body>
+</html>

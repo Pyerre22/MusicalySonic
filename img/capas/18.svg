@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" font-family="Arial,Helvetica,sans-serif">
+<title>Abbey Road • MusicalySonic</title>
+<defs>
+<radialGradient id="fade" cx=".28" cy=".16" r=".93"><stop stop-color="#fff"/><stop offset=".23" stop-color="#fac86e"/><stop offset=".64" stop-color="#c2f6db"/><stop offset="1" stop-color="#1c3430"/></radialGradient>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#c2f6db" stop-opacity=".15"/><stop offset=".7" stop-color="#1c3430" stop-opacity="0"/><stop offset="1" stop-color="#fac86e" stop-opacity=".16"/></linearGradient>
+<clipPath id="c"><path d="M0 51h400v230H0z"/></clipPath></defs>
+<rect width="400" height="400" fill="#1c3430"/><rect width="400" height="400" fill="url(#bg)"/>
+<g fill="#fff" font-size="14" letter-spacing="1.9" font-weight="700"><text x="22" y="33">THE BEATLES</text><text x="378" y="33" text-anchor="end" fill="#c2f6db">MS / 18</text></g>
+<g clip-path="url(#c)"><circle cx="199" cy="164" r="80" fill="url(#fade)"/><g fill="none" stroke="#c2f6db" stroke-width="2"><rect x="98" y="63" width="204" height="204" transform="rotate(0 200 165)" stroke="#fac86e"/><rect x="98" y="63" width="204" height="204" transform="rotate(13 200 165)" stroke="#c2f6db"/><rect x="98" y="63" width="204" height="204" transform="rotate(26 200 165)" stroke="#c2f6db"/><rect x="98" y="63" width="204" height="204" transform="rotate(39 200 165)" stroke="#fac86e"/><rect x="98" y="63" width="204" height="204" transform="rotate(52 200 165)" stroke="#c2f6db"/><rect x="98" y="63" width="204" height="204" transform="rotate(65 200 165)" stroke="#c2f6db"/><rect x="98" y="63" width="204" height="204" transform="rotate(78 200 165)" stroke="#fac86e"/><rect x="98" y="63" width="204" height="204" transform="rotate(91 200 165)" stroke="#c2f6db"/><rect x="98" y="63" width="204" height="204" transform="rotate(104 200 165)" stroke="#c2f6db"/><rect x="98" y="63" width="204" height="204" transform="rotate(117 200 165)" stroke="#fac86e"/></g></g>
+<path d="M22 294H378" stroke="#c2f6db" opacity=".7"/>
+<text x="20" y="364" font-size="49" fill="white" letter-spacing="-1.6" font-weight="900">ABBEY ROAD</text>
+</svg>

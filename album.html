@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090909">
+    <meta name="description" content="Descubra o álbum, registre sua avaliação e escreva sua resenha no MusicalySonic.">
+    <title>Álbum | MusicalySonic</title>
+    <link rel="icon" href="img/ms.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="album.css">
+    <script src="albuns.js" defer></script>
+    <script src="app.js" defer></script>
+    <script src="album.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#detalhes-album">Ir para o álbum</a>
+    <p class="feedback-global" id="feedback-global" role="status" aria-live="polite" aria-atomic="true"></p>
+    <noscript><p class="aviso-site">Ative o JavaScript para abrir os álbuns e acessar a sua biblioteca.</p></noscript>
+
+    <main class="pagina-album">
+        <header class="cabecalho-album">
+            <a href="index.html#explorar" class="voltar-albuns">
+                <span aria-hidden="true">←</span> Voltar para os álbuns
+            </a>
+            <a href="index.html" class="marca-album" aria-label="MusicalySonic, início">MUSICALY<span>SONIC</span></a>
+        </header>
+
+        <section id="detalhes-album" class="detalhes-album" tabindex="-1" aria-label="Detalhes do álbum">
+            <p role="status">Abra um álbum pelo <a href="index.html#explorar">catálogo</a>.</p>
+        </section>
+
+        <section id="area-resenhas" class="area-resenhas" aria-labelledby="titulo-resenhas" hidden>
+            <div class="titulo-secao-resenhas">
+                <div>
+                    <h2 id="titulo-resenhas">O que você achou?</h2>
+                    <p>Sua resenha fica salva apenas neste navegador.</p>
+                </div>
+                <span class="icone-resenha" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="m4 16 13-13 4 4-13 13-5 1zM14 6l4 4"/></svg></span>
+            </div>
+            <div class="grade-resenhas">
+                <form id="form-resenha" class="cartao-escrever-resenha">
+                    <h3 class="cabecalho-cartao"><label for="texto-resenha">Escreva sua resenha</label></h3>
+                    <textarea id="texto-resenha" name="resenha" rows="7" maxlength="3000"
+                        placeholder="O que este álbum representa para você? Fale sobre as músicas, a produção, a atmosfera..."
+                        aria-describedby="contador-resenha mensagem-resenha"></textarea>
+                    <div class="rodape-resenha">
+                        <span id="contador-resenha">0/3000</span>
+                        <button type="submit" class="botao-principal">Salvar resenha <span aria-hidden="true">→</span></button>
+                    </div>
+                    <p id="mensagem-resenha" role="status" aria-live="polite"></p>
+                </form>
+
+                <section class="resenha-salva" aria-labelledby="titulo-resenha-salva">
+                    <h3 class="cabecalho-cartao" id="titulo-resenha-salva">Sua resenha</h3>
+                    <div class="conteudo-resenha">
+                        <span class="aspas-resenha" aria-hidden="true">“</span>
+                        <p id="resenha-exibida">Você ainda não escreveu uma resenha para este álbum.</p>
+                    </div>
+                    <div class="rodape-publicacao">
+                        <span id="status-publicacao">Nenhuma resenha salva</span>
+                        <button type="button" id="excluir-resenha" class="botao-limpar" hidden>Excluir resenha</button>
+                    </div>
+                </section>
+            </div>
+        </section>
+
+        <footer class="rodape-pagina-album">
+            <span>MUSICALYSONIC</span>
+            <span>Música é experiência.</span>
+        </footer>
+    </main>
+</body>
+</html>
